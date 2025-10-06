@@ -398,7 +398,15 @@ app.get('/api/templates', async (req, res) => {
   }
 });
 
-// Organization prompts endpoint\napp.get(" /api/organization-prompts, async (req, res) => {\n try {\n const data = await readData();\n res.json(data.organizationPrompts || {});\n } catch (error) {\n res.status(500).json({ error: error.message });\n }\n});\n
+// Organization prompts endpoint
+app.get('/api/organization-prompts', async (req, res) => {
+  try {
+    const data = await readData();
+    res.json(data.organizationPrompts || {});
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
 
 
 // ===== EMAIL VERIFICATION ENDPOINTS =====
