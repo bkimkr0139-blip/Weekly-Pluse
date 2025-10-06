@@ -1,0 +1,414 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@company.com",
+      "password": "admin123",
+      "role": "admin",
+      "teamId": "1",
+      "organizationId": "1",
+      "position": "Administrator",
+      "phone": "010-9738-3469",
+      "status": "active",
+      "updated_at": "2025-10-06T07:36:12.080Z"
+    },
+    {
+      "id": "2",
+      "name": "Manager Kim",
+      "email": "manager@company.com",
+      "password": "manager123",
+      "role": "manager",
+      "teamId": "1",
+      "organizationId": "3",
+      "position": "Team Leader",
+      "phone": "010-2345-6789",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "User Lee",
+      "email": "user1@company.com",
+      "password": "user123",
+      "role": "user",
+      "teamId": "1",
+      "organizationId": "5",
+      "position": "Staff",
+      "phone": "010-3456-7890",
+      "status": "active"
+    },
+    {
+      "email": "bkimkr@nate.com",
+      "full_name": "김병철",
+      "password": "111111",
+      "organizationId": "2",
+      "role": "user",
+      "emailVerified": true,
+      "id": "1759735356572",
+      "status": "active",
+      "created_at": "2025-10-06T07:22:36.572Z",
+      "approved_at": "2025-10-06T07:22:53.736Z",
+      "teamId": "1",
+      "name": "김병철",
+      "position": "대리",
+      "phone": "",
+      "updated_at": "2025-10-06T09:06:46.089Z"
+    },
+    {
+      "email": "bkimkr0139@gmail.com",
+      "full_name": "김병로",
+      "password": "111111",
+      "organizationId": "2",
+      "role": "manager",
+      "emailVerified": true,
+      "id": "1759742917982",
+      "status": "active",
+      "created_at": "2025-10-06T09:28:37.982Z",
+      "approved_at": "2025-10-06T09:28:46.195Z",
+      "teamId": "1",
+      "name": "김병로",
+      "position": "팀장",
+      "phone": "",
+      "updated_at": "2025-10-06T09:29:10.183Z"
+    }
+  ],
+  "pending_users": [],
+  "teams": [
+    {
+      "id": "1",
+      "name": "Team A",
+      "managerId": "2",
+      "templateId": "1"
+    },
+    {
+      "id": "2",
+      "name": "영업팀",
+      "managerId": "2",
+      "templateId": "1"
+    },
+    {
+      "id": "3",
+      "name": "개발팀",
+      "managerId": "2",
+      "templateId": "1"
+    },
+    {
+      "id": "4",
+      "name": "연구개발팀",
+      "managerId": "2",
+      "templateId": "1"
+    },
+    {
+      "id": "5",
+      "name": "품질관리팀",
+      "managerId": "2",
+      "templateId": "1"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "1",
+      "name": "위즈베이스",
+      "type": "company",
+      "parentId": null
+    },
+    {
+      "id": "2",
+      "name": "AI융합본부",
+      "type": "division",
+      "parentId": "1"
+    },
+    {
+      "id": "3",
+      "name": "영업팀",
+      "type": "department",
+      "parentId": "2"
+    },
+    {
+      "id": "4",
+      "name": "개발팀",
+      "type": "department",
+      "parentId": "2"
+    },
+    {
+      "id": "5",
+      "name": "OCI본부",
+      "type": "division",
+      "parentId": "1"
+    },
+    {
+      "id": "6",
+      "name": "기술팀",
+      "type": "department",
+      "parentId": "5"
+    }
+  ],
+  "reports": [
+    {
+      "title": "New Weekly Report",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1759676672284",
+      "data": {
+        "completed": "안녕안녕",
+        "planned": "뭐하니 무하니",
+        "notes": "",
+        "team": "1"
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759723741195",
+      "createdAt": "2025-10-06T04:09:01.195Z",
+      "updatedAt": "2025-10-06T04:30:18.714Z"
+    },
+    {
+      "title": "New Weekly Report",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1759676672284",
+      "data": {
+        "completed": "",
+        "planned": "",
+        "notes": "",
+        "team": "1"
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759723841886",
+      "createdAt": "2025-10-06T04:10:41.886Z",
+      "updatedAt": "2025-10-06T09:01:47.270Z",
+      "rejectionReason": "test"
+    },
+    {
+      "title": "New Weekly Report",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1759675530354",
+      "data": {
+        "completed": "제발 이제 버그 픽스좀",
+        "planned": "무슨버스가이렇게도 많냐.",
+        "notes": "",
+        "team": "1"
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759724193465",
+      "createdAt": "2025-10-06T04:16:33.465Z",
+      "updatedAt": "2025-10-06T04:16:45.811Z"
+    },
+    {
+      "title": "New Weekly Report",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1759676672284",
+      "data": {
+        "completed": "어어어엉",
+        "planned": "1111111",
+        "notes": "",
+        "team": "1"
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759724275645",
+      "createdAt": "2025-10-06T04:17:55.645Z",
+      "updatedAt": "2025-10-06T04:30:18.733Z"
+    },
+    {
+      "title": "Admin User 주간보고서",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1",
+      "data": {
+        "team": "Admin User",
+        "completed": "- 영업 목표 달성\n- 신규 고객 유치\n- 기존 고객 관리 및 상담\n- 제품 소개 및 판매\n- 계약 체결 및 관리\n- 시장 조사 및 분석\n- 판매 데이터 정리 및 보고\n- 영업 전략 수립 및 실행",
+        "planned": "- 이번주 추석연휴 예정"
+      },
+      "created_by": "admin@company.com",
+      "id": "1759725123588",
+      "createdAt": "2025-10-06T04:32:03.588Z",
+      "updatedAt": "2025-10-06T07:25:24.285Z"
+    },
+    {
+      "title": "Admin User 주간보고서",
+      "templateId": "1",
+      "status": "draft",
+      "authorId": "1",
+      "data": {
+        "team": "Admin User",
+        "completed": "- 영업 목표 설정 및 달성 현황 분석\n- 신규 고객 발굴 및 기존 고객 관리\n- 판매 전략 및 프로모션 계획 수립\n- 매출 데이터 수집 및 보고서 작성\n- 고객 피드백 수집 및 개선 점 도출\n- 영업 교육 및 팀워크 강화 활동 실시",
+        "planned": "- 기술팀 프로젝트 진행 상황 점검\n- 시스템 안정성 및 성능 개선 작업\n- 신규 기술 도입 검토 및 평가\n- 팀원 교육 및 기술 세미나 개최\n- 외부 파트너와 협업 방안 논의"
+      },
+      "created_by": "admin@company.com",
+      "id": "1759738689038",
+      "createdAt": "2025-10-06T08:18:09.038Z",
+      "updatedAt": "2025-10-06T08:18:09.038Z"
+    },
+    {
+      "title": "Admin User 주간보고서",
+      "templateId": "1",
+      "status": "draft",
+      "authorId": "1",
+      "data": {
+        "team": "Admin User",
+        "completed": "- 영업팀 프로젝트 완료\n- 고객 상담 및 계약 체결 진행\n- 판매 목표 달성\n- 신규 고객 확보\n- 고객 피드백 수집 및 분석\n- 팀 내 교육 및 워크숍 실시",
+        "planned": "- 영업 계획 수립\n- 고객 관리 및 상담\n- 신규 고객 발굴\n- 기존 고객 유지 전략\n- 판매 목표 설정 및 분석\n- 시장 동향 조사\n- 경쟁사 분석\n- 영업 자료 작성 및 배포"
+      },
+      "created_by": "admin@company.com",
+      "id": "1759740274884",
+      "createdAt": "2025-10-06T08:44:34.884Z",
+      "updatedAt": "2025-10-06T08:44:34.884Z"
+    },
+    {
+      "title": "Admin User 주간보고서",
+      "templateId": "1",
+      "status": "draft",
+      "authorId": "1",
+      "data": {
+        "team": "Admin User",
+        "completed": "- mx ai 개발 완료",
+        "planned": "- MA AI 개발 지속 진행"
+      },
+      "created_by": "admin@company.com",
+      "id": "1759740333228",
+      "createdAt": "2025-10-06T08:45:33.228Z",
+      "updatedAt": "2025-10-06T08:45:33.228Z"
+    },
+    {
+      "title": "User 주간보고서",
+      "templateId": "1",
+      "status": "archived",
+      "authorId": "1759676672284",
+      "data": {
+        "team": "User",
+        "completed": "- 한일 A 완료\n- 한일 B 완료",
+        "planned": "- 할일 ㅊ  \n- 할일 D  "
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759741293435",
+      "createdAt": "2025-10-06T09:01:33.435Z",
+      "updatedAt": "2025-10-06T09:01:47.277Z"
+    },
+    {
+      "title": "2025년 10월 1주차 주간보고 (병합본)",
+      "templateId": "1",
+      "status": "submitted",
+      "authorId": "1759676672284",
+      "data": {
+        "completed": "- 한일 A, B 완료",
+        "planned": "- 할일 ㅊ  \n- 할일 D  ",
+        "notes": "",
+        "mergedFrom": [
+          "1759723841886",
+          "1759741293435"
+        ]
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759741307246",
+      "createdAt": "2025-10-06T09:01:47.246Z",
+      "updatedAt": "2025-10-06T09:01:47.246Z"
+    },
+    {
+      "title": "User 주간보고서",
+      "templateId": "1",
+      "status": "submitted",
+      "authorId": "1759735356572",
+      "data": {
+        "team": "User",
+        "completed": "- 영업활동 AA 완료",
+        "planned": "- 영업예정 BB"
+      },
+      "created_by": "bkimkr@nate.com",
+      "id": "1759742369820",
+      "createdAt": "2025-10-06T09:19:29.820Z",
+      "updatedAt": "2025-10-06T09:20:23.071Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "1",
+      "name": "기본 주간 보고서",
+      "isDefault": true,
+      "completedTasksTemplate": "완료한 업무를 입력하세요",
+      "plannedTasksTemplate": "예정된 업무를 입력하세요",
+      "description": "기본 주간 보고서 템플릿",
+      "organizationType": "general"
+    },
+    {
+      "id": "2",
+      "name": "영업팀 주간 보고서",
+      "isDefault": false,
+      "completedTasksTemplate": "이번 주 완료한 영업 활동:\n- 신규 고객 접촉\n- 기존 고객 관리\n- 계약 체결\n- 견적서 발송\n등을 입력하세요",
+      "plannedTasksTemplate": "다음 주 예정된 영업 활동:\n- 신규 고객 발굴\n- 고객 미팅 일정\n- 제안서 준비\n- 계약 협상\n등을 입력하세요",
+      "description": "영업팀을 위한 특화된 주간 보고서 템플릿",
+      "organizationType": "sales",
+      "questions": [
+        "이번 주 신규 고객 접촉은 몇 건이었나요?",
+        "계약 성사율은 어떠했나요?",
+        "주요 영업 성과나 어려움은 무엇인가요?",
+        "다음 주 중요한 고객 미팅이 있나요?"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "개발팀 주간 보고서",
+      "isDefault": false,
+      "completedTasksTemplate": "이번 주 완료한 개발 업무:\n- 기능 구현\n- 버그 수정\n- 코드 리뷰\n- 테스트 작성\n- 배포 작업\n등을 입력하세요",
+      "plannedTasksTemplate": "다음 주 예정된 개발 업무:\n- 새로운 기능 개발\n- 기술 부채 해결\n- 성능 최적화\n- 코드 리팩토링\n등을 입력하세요",
+      "description": "개발팀을 위한 특화된 주간 보고서 템플릿",
+      "organizationType": "development",
+      "questions": [
+        "이번 주 완료한 주요 기능은 무엇인가요?",
+        "발견되거나 해결된 버그는 몇 개인가요?",
+        "코드 리뷰에서 나온 주요 피드백은 무엇인가요?",
+        "기술적 도전이나 학습한 내용이 있나요?",
+        "다음 주 개발 우선순위는 무엇인가요?"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "기술팀 주간 보고서",
+      "isDefault": false,
+      "completedTasksTemplate": "이번 주 완료한 기술 업무:\n- 인프라 관리\n- 시스템 모니터링\n- 보안 점검\n- 장애 대응\n- 기술 지원\n등을 입력하세요",
+      "plannedTasksTemplate": "다음 주 예정된 기술 업무:\n- 시스템 업그레이드\n- 보안 강화\n- 모니터링 개선\n- 백업 점검\n등을 입력하세요",
+      "description": "기술팀을 위한 특화된 주간 보고서 템플릿",
+      "organizationType": "technical",
+      "questions": [
+        "시스템 안정성은 어떠했나요?",
+        "발생한 장애나 문제는 무엇인가요?",
+        "보안 관련 점검 사항이 있나요?",
+        "인프라 성능 최적화 작업은 어떠했나요?",
+        "다음 주 주요 기술 과제는 무엇인가요?"
+      ]
+    }
+  ],
+  "organizationPrompts": {
+    "영업팀": {
+      "templateId": "2",
+      "systemPrompt": "당신은 영업팀의 업무를 잘 이해하는 전문 AI 어시스턴트입니다. 영업 활동, 고객 관리, 매출 목표 등에 대해 구체적이고 실용적인 질문을 하여 주간 보고서 작성을 도와주세요.",
+      "questions": [
+        "이번 주 신규 고객 접촉은 몇 건이었나요?",
+        "계약 성사율은 어떠했나요?",
+        "주요 영업 성과나 어려움은 무엇인가요?",
+        "다음 주 중요한 고객 미팅이 있나요?"
+      ]
+    },
+    "개발팀": {
+      "templateId": "3",
+      "systemPrompt": "당신은 소프트웨어 개발팀의 업무를 잘 이해하는 전문 AI 어시스턴트입니다. 개발 진행상황, 기술적 도전, 코드 품질 등에 대해 구체적이고 기술적인 질문을 하여 주간 보고서 작성을 도와주세요.",
+      "questions": [
+        "이번 주 완료한 주요 기능은 무엇인가요?",
+        "발견되거나 해결된 버그는 몇 개인가요?",
+        "코드 리뷰에서 나온 주요 피드백은 무엇인가요?",
+        "기술적 도전이나 학습한 내용이 있나요?",
+        "다음 주 개발 우선순위는 무엇인가요?"
+      ]
+    },
+    "기술팀": {
+      "templateId": "4",
+      "systemPrompt": "당신은 IT 기술팀의 업무를 잘 이해하는 전문 AI 어시스턴트입니다. 인프라 관리, 시스템 안정성, 보안 등에 대해 구체적이고 전문적인 질문을 하여 주간 보고서 작성을 도와주세요.",
+      "questions": [
+        "시스템 안정성은 어떠했나요?",
+        "발생한 장애나 문제는 무엇인가요?",
+        "보안 관련 점검 사항이 있나요?",
+        "인프라 성능 최적화 작업은 어떠했나요?",
+        "다음 주 주요 기술 과제는 무엇인가요?"
+      ]
+    }
+  }
+}
